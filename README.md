@@ -12,24 +12,26 @@ python3 examples/chapter_01_evaluation.py
 
 The chapter entry points use scripted responses and fictional data by default. You can run the core exercises without an API key or a model download.
 
-| Chapter | Script |
-| --- | --- |
-| 1. Evaluation | [chapter_01_evaluation.py](examples/chapter_01_evaluation.py) |
-| 2. First LLM version | [chapter_02_first_llm.py](examples/chapter_02_first_llm.py) |
-| 3. Document preparation | [chapter_03_documents.py](examples/chapter_03_documents.py) |
-| 4. Retrieval | [chapter_04_retrieval.py](examples/chapter_04_retrieval.py) |
-| 5. Citations | [chapter_05_citations.py](examples/chapter_05_citations.py) |
-| 6. Uncertainty | [chapter_06_uncertainty.py](examples/chapter_06_uncertainty.py) |
-| 7. Tool calling | [chapter_07_tool_calling.py](examples/chapter_07_tool_calling.py) |
-| 8. MCP | [chapter_08_mcp.py](examples/chapter_08_mcp.py) |
-| 9. Access control | [chapter_09_access.py](examples/chapter_09_access.py) |
-| 10. Local HTTP service | [chapter_10_service.py](examples/chapter_10_service.py) |
-| 11. Measurement | [chapter_11_measurement.py](examples/chapter_11_measurement.py) |
-| 12. Release evaluation | [chapter_12_release_evaluation.py](examples/chapter_12_release_evaluation.py) |
-| 13. Search index | [chapter_13_search_index.py](examples/chapter_13_search_index.py) |
-| 14. Multi-step requests | [chapter_14_multi_step.py](examples/chapter_14_multi_step.py) |
-| 15. Feedback review | [chapter_15_feedback_review.py](examples/chapter_15_feedback_review.py) |
-| 16. Incident replay | [chapter_16_incident_replay.py](examples/chapter_16_incident_replay.py) |
+Open a notebook from the repository root or the `examples` directory, select a Python kernel, and run the cells in order. The notebooks show saved output from the fictional exercises.
+
+| Chapter | Script | Notebook |
+| --- | --- | --- |
+| 1. Evaluation | [chapter_01_evaluation.py](examples/chapter_01_evaluation.py) | [Open notebook](examples/chapter_01_evaluation.ipynb) |
+| 2. First LLM version | [chapter_02_first_llm.py](examples/chapter_02_first_llm.py) | [Open notebook](examples/chapter_02_first_llm.ipynb) |
+| 3. Document preparation | [chapter_03_documents.py](examples/chapter_03_documents.py) | [Open notebook](examples/chapter_03_documents.ipynb) |
+| 4. Retrieval | [chapter_04_retrieval.py](examples/chapter_04_retrieval.py) | [Open notebook](examples/chapter_04_retrieval.ipynb) |
+| 5. Citations | [chapter_05_citations.py](examples/chapter_05_citations.py) | [Open notebook](examples/chapter_05_citations.ipynb) |
+| 6. Uncertainty | [chapter_06_uncertainty.py](examples/chapter_06_uncertainty.py) | [Open notebook](examples/chapter_06_uncertainty.ipynb) |
+| 7. Tool calling | [chapter_07_tool_calling.py](examples/chapter_07_tool_calling.py) | [Open notebook](examples/chapter_07_tool_calling.ipynb) |
+| 8. MCP | [chapter_08_mcp.py](examples/chapter_08_mcp.py) | [Open notebook](examples/chapter_08_mcp.ipynb) |
+| 9. Access control | [chapter_09_access.py](examples/chapter_09_access.py) | [Open notebook](examples/chapter_09_access.ipynb) |
+| 10. Local HTTP service | [chapter_10_service.py](examples/chapter_10_service.py) | [Open notebook](examples/chapter_10_service.ipynb) |
+| 11. Measurement | [chapter_11_measurement.py](examples/chapter_11_measurement.py) | [Open notebook](examples/chapter_11_measurement.ipynb) |
+| 12. Release evaluation | [chapter_12_release_evaluation.py](examples/chapter_12_release_evaluation.py) | [Open notebook](examples/chapter_12_release_evaluation.ipynb) |
+| 13. Search index | [chapter_13_search_index.py](examples/chapter_13_search_index.py) | [Open notebook](examples/chapter_13_search_index.ipynb) |
+| 14. Multi-step requests | [chapter_14_multi_step.py](examples/chapter_14_multi_step.py) | [Open notebook](examples/chapter_14_multi_step.ipynb) |
+| 15. Feedback review | [chapter_15_feedback_review.py](examples/chapter_15_feedback_review.py) | [Open notebook](examples/chapter_15_feedback_review.ipynb) |
+| 16. Incident replay | [chapter_16_incident_replay.py](examples/chapter_16_incident_replay.py) | [Open notebook](examples/chapter_16_incident_replay.ipynb) |
 
 For commands requiring a question, pass it as one quoted argument.
 
