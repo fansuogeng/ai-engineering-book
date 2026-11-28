@@ -6,3 +6,5 @@ venv/
 .env
 .env.*
 service-events.jsonl
+incident-fixture.jsonl
+policy-search.sqlite*

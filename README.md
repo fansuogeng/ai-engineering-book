@@ -26,6 +26,10 @@ The chapter entry points use scripted responses and fictional data by default. Y
 | 10. Local HTTP service | [chapter_10_service.py](examples/chapter_10_service.py) |
 | 11. Measurement | [chapter_11_measurement.py](examples/chapter_11_measurement.py) |
 | 12. Release evaluation | [chapter_12_release_evaluation.py](examples/chapter_12_release_evaluation.py) |
+| 13. Search index | [chapter_13_search_index.py](examples/chapter_13_search_index.py) |
+| 14. Multi-step requests | [chapter_14_multi_step.py](examples/chapter_14_multi_step.py) |
+| 15. Feedback review | [chapter_15_feedback_review.py](examples/chapter_15_feedback_review.py) |
+| 16. Incident replay | [chapter_16_incident_replay.py](examples/chapter_16_incident_replay.py) |
 
 For commands requiring a question, pass it as one quoted argument.
 
@@ -71,4 +75,16 @@ Compare the [baseline snapshot](examples/capstone_policies.json) with the [candi
 python3 examples/chapter_03_documents.py \
   --policies examples/capstone_policies.json \
   --compare examples/capstone_policies_v2.json
+```
+
+## Extended exercises
+
+Chapter 13 requires Python's SQLite library with FTS5 full-text search enabled. Chapters 14–16 use the standard library, fictional policy snapshots, and scripted results. The incident replay uses no live server.
+
+```sh
+python3 examples/chapter_13_search_index.py compare --limit 1
+python3 examples/chapter_14_multi_step.py \
+  --step deadline --step claim-status --claim-id EXP-1042
+python3 examples/chapter_15_feedback_review.py
+python3 examples/chapter_16_incident_replay.py --case stale-policy
 ```
