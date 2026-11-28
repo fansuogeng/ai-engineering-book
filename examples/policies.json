@@ -1,0 +1,25 @@
+[
+  {"id":"expenses","version":1,"audience":"staff","sections":[
+    {"id":"deadline","text":"Submit expense claims within 30 days of purchase."},
+    {"id":"receipts","text":"Receipts are required for expense claims over $50."}
+  ]},
+  {"id":"remote-work","version":1,"audience":"staff","sections":[
+    {"id":"weekly-limit","text":"Employees may work remotely up to two days per week."}
+  ]},
+  {"id":"accounts","version":1,"audience":"staff","sections":[
+    {"id":"display-name","text":"Change your display name from your employee self-service portal profile."},
+    {"id":"password-reset","text":"Reset your password through the employee self-service portal."}
+  ]},
+  {"id":"equipment","version":1,"audience":"staff","sections":[
+    {"id":"return","text":"Return company equipment within five business days of your last day."}
+  ]},
+  {"id":"travel","version":1,"audience":"staff","sections":[
+    {"id":"approval","text":"Manager approval is required for international business travel."}
+  ]},
+  {"id":"vacation","version":1,"audience":"staff","sections":[
+    {"id":"carryover","text":"Employees may carry over up to five vacation days into the next year."}
+  ]},
+  {"id":"finance-review","version":1,"audience":"finance","sections":[
+    {"id":"triage","text":"Finance reviewers triage flagged expense claims every Tuesday."}
+  ]}
+]

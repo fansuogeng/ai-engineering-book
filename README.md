@@ -1,0 +1,74 @@
+# AI Engineering from Prototype to Production
+
+Companion code for *AI Engineering from Prototype to Production* by **Michael Geng**. The examples develop a fictional workplace policy assistant through evaluation, retrieval, citations, tool calling, MCP, and deployment.
+
+## Get started
+
+Clone or download this repository and run the commands from its root. Most chapters use Python 3.10 or later and the standard library. Start with the offline evaluation.
+
+```sh
+python3 examples/chapter_01_evaluation.py
+```
+
+The chapter entry points use scripted responses and fictional data by default. You can run the core exercises without an API key or a model download.
+
+| Chapter | Script |
+| --- | --- |
+| 1. Evaluation | [chapter_01_evaluation.py](examples/chapter_01_evaluation.py) |
+| 2. First LLM version | [chapter_02_first_llm.py](examples/chapter_02_first_llm.py) |
+| 3. Document preparation | [chapter_03_documents.py](examples/chapter_03_documents.py) |
+| 4. Retrieval | [chapter_04_retrieval.py](examples/chapter_04_retrieval.py) |
+| 5. Citations | [chapter_05_citations.py](examples/chapter_05_citations.py) |
+| 6. Uncertainty | [chapter_06_uncertainty.py](examples/chapter_06_uncertainty.py) |
+| 7. Tool calling | [chapter_07_tool_calling.py](examples/chapter_07_tool_calling.py) |
+| 8. MCP | [chapter_08_mcp.py](examples/chapter_08_mcp.py) |
+| 9. Access control | [chapter_09_access.py](examples/chapter_09_access.py) |
+| 10. Local HTTP service | [chapter_10_service.py](examples/chapter_10_service.py) |
+| 11. Measurement | [chapter_11_measurement.py](examples/chapter_11_measurement.py) |
+| 12. Release evaluation | [chapter_12_release_evaluation.py](examples/chapter_12_release_evaluation.py) |
+
+For commands requiring a question, pass it as one quoted argument.
+
+```sh
+python3 examples/chapter_02_first_llm.py 'When should I submit expense claims?'
+python3 examples/chapter_07_tool_calling.py 'What is the status of EXP-1042?'
+```
+
+## MCP exercise
+
+Chapter 8 uses Python 3.11 or later and the pinned SDK in [requirements-mcp.txt](requirements-mcp.txt). The commands below use the macOS and Linux virtual environment layout. On Windows use `.venv\Scripts\python.exe` in place of `.venv/bin/python`.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements-mcp.txt
+.venv/bin/python examples/chapter_08_mcp.py 'What is the status of EXP-1042?'
+```
+
+The client launches the local expense server as a subprocess.
+
+## Optional live model and HTTP exercises
+
+For a live model, start Ollama and pass an installed model's name using `--model`. Use a tool-capable model for the tool calling exercises.
+
+```sh
+python3 examples/chapter_02_first_llm.py 'When should I submit expense claims?' --model llama3.2
+```
+
+Chapter 10 starts a local service on `127.0.0.1:8000`. Run it in one terminal and send the requests described in the book from another. Chapter 11 can summarize the JSONL events from that service. Chapter 10 uses a fixed fictional staff identity for local smoke tests.
+
+```sh
+python3 examples/chapter_10_service.py 2> service-events.jsonl
+python3 examples/chapter_11_measurement.py service-events.jsonl
+```
+
+Run the second command after stopping the listener.
+
+## Capstone
+
+Compare the [baseline snapshot](examples/capstone_policies.json) with the [candidate snapshot](examples/capstone_policies_v2.json) using the document preparation script.
+
+```sh
+python3 examples/chapter_03_documents.py \
+  --policies examples/capstone_policies.json \
+  --compare examples/capstone_policies_v2.json
+```

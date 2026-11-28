@@ -1,0 +1,12 @@
+[
+  {"id":"workspace-equipment","version":2,"audience":"staff","sections":[
+    {"id":"returns","text":"Return loaned workspace equipment within seven business days of your last working day."},
+    {"id":"labels","text":"The workplace team supplies prepaid shipping labels for laptop returns."}
+  ]},
+  {"id":"access-badges","version":1,"audience":"staff","sections":[
+    {"id":"returns","text":"Return access badges to the reception desk on your last working day."}
+  ]},
+  {"id":"workplace-operations","version":1,"audience":"operations","sections":[
+    {"id":"labels","text":"Workplace operations reconciles prepaid label invoices every Thursday."}
+  ]}
+]
